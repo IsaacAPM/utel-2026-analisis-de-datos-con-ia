@@ -7,6 +7,7 @@
 > **Programa:** Facilitador para las Herramientas de IA y Tech Mindset  
 > **Institución:** Utel Universidad  
 > **Modalidad:** Workshop práctico (*aprender haciendo*)
+> **Instructor: Isaac Alejandro Pimentel Morales**
 
 ---
 
